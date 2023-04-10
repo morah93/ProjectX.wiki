@@ -25,7 +25,7 @@ A visualization of what the app will look like.
 
 ***
 
-[FEATURE LIST]()
+[FEATURE LIST](https://github.com/morah93/ProjectX/wiki/MVP-FEATURES-LIST)
 
 List of the functional features of the app.
 
@@ -37,14 +37,6 @@ Documentation of the API routes used to make requests to the database
 
 ***
 
-### **Feature list**
-
-User Auth
-Folders - Recipes
-
-Lists - Ingredients / Measurements and Cost
-
-Calculator
 
 ### **Tables**
 
