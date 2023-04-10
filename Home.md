@@ -19,6 +19,24 @@ SQlite3 database schema
 
 ***
 
+[WIRE FRAME](https://github.com/morah93/ProjectX/wiki/Wireframe)
+
+A visualization of what the app will look like.
+
+***
+
+[FEATURE LIST]()
+
+List of the functional features of the app.
+
+***
+
+[API DOCUMENTATION]()
+
+Documentation of the API routes used to make requests to the database
+
+***
+
 ### **Feature list**
 
 User Auth
