@@ -35,3 +35,16 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
+
+
+* TO DO:
+
+Users can in their account add items and get total cost for goods purchased
+
+Users can calculate their cost so as to see their monthly expenditure.
+
+Users can add edit or delete items from their list
+
+Users can save lists to their account
+
+Users can create, edit and delete folders
