@@ -13,6 +13,12 @@ Agile framework to visualize what the workflow should be.
 
 ***
 
+[DATABASE SCHEMA](https://github.com/morah93/ProjectX/wiki/Schema)
+
+SQlite3 database schema
+
+***
+
 ### **Feature list**
 
 User Auth
