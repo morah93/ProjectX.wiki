@@ -6,9 +6,12 @@ Quick Calculator WEBSITE to figure out Capital vs Profit
 Collecting prices for ingredients or goods purchased to get total out of pocket cost vs profit brought in.
 
 ***
+
 [USER STORIES](https://github.com/morah93/ProjectX/wiki/User-Stories)
 
-Agile framework to visualize what the workflow should be
+Agile framework to visualize what the workflow should be.
+
+***
 
 ### **Feature list**
 
